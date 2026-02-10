@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>html form</title>
+</head>
+<body>
+    <form action="">
+        <label for="">First Name :</label>
+        <input type="text" placeholder="First Name" name="fName">
+        <br>
+        <label for="">Last Name :</label>
+        <input type="text" placeholder="Last Name" name="lName">
+        <br>
+        <label for="">Email :</label>
+        <input type="email" placeholder="Email" name="email">
+        <br>
+        <label for="">Password :</label>
+        <input type="password" placeholder="Password" name="pass">
+        <br>
+        <label for="">Phone No :</label>
+        <input type="tel" placeholder="Phone Number" name="phone">
+        <br>
+        <label for="">Address : </label>
+        <textarea cols="30" rows="4" name="address"></textarea>
+        <br>
+        <label for="">Age : </label>
+        <input type="number" placeholder="Age" name="age">
+        <br>
+        <label for="">Gender :</label>
+        <input type="radio" name="gen" value="male"><label>Male</label>
+        <input type="radio" name="gen" value="female"><label>Female</label>
+        <input type="radio" name="gen" value="others"><label>Others</label>
+
+        <br>
+
+        <label for="">DOB :</label>
+        <input type="date">
+        <input type="datetime-local" name="date">
+        <br>
+        <label for="">Nationality :</label>
+        <!-- <select name="nation" id="" multiple> -->
+            <select name="nation" id="">
+            <option value="India">India</option>
+            <option value="Russia">Russia</option>
+            <option value="Israil" selected>Israil</option>
+            <option value="USA">USA</option>
+            <option value="Italy">Italy</option>
+        </select>
+        <br>
+
+        <label for="">pincode :</label>
+        <input type="number" placeholder="enter pincode">
+        <br>
+   <label for="">hobbies :</label>
+   <input type="checkbox" name="hoby" value="dancing"><label>dancing</label>
+   <input type="checkbox" name="hoby" value="singing"><label>singing</label>
+   <input type="checkbox" name="hoby" value="playing"><label>playing</label>
+   <input type="checkbox" name="hoby" value="swim"><label>swimming</label>
+   <input type="checkbox" name="hoby" value="read"><label>reading</label>
+
+
+        <br>
+
+        <label for="">upload cv : </label>
+        <input type="file" name="file">
+        <br>
+        <input type="text" list="data">
+     <datalist id="data">
+         <option value="India">India</option>
+            <option value="Russia">Russia</option>
+            <option value="Israil" selected>Israil</option>
+            <option value="USA">USA</option>
+            <option value="Italy">Italy</option>
+     </datalist>
+        <br>
+
+        <input type="range" name="range" id="range"><span id="show"></span>
+
+        <br>
+
+        <input type="color" name="color">
+
+        <br>
+        <!-- <input type="submit"> -->
+        <!-- <input type="reset"> -->
+        <button type="submit">submit</button>
+        <button type="reset">Reset</button>
+    </form>
+
+    <!-- <script>
+        let range = document.querySelector("#range");
+        range.addEventListener("change" , e=>{
+            console.log(e.target.value);
+            document.getElementById("show").innerHTML = `<h3>${e.target.value} %</h3>`
+        })
+    </script> -->
+</body>
+</html>

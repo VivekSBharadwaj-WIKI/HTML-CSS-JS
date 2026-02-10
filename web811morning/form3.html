@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form novalidate>
+        <input type="text" placeholder="enter name" name="uname"
+        required
+        pattern="[A-Za-z].{4,6}"
+        >
+       
+        <br><br>
+        <input type="email" placeholder="enter email" name="mail"
+        required
+        pattern="[a-z0-9._%+-]+@[a-z0-9.-]+\.[a-z]{2,4}$"
+        >
+        <br><br>
+       <input type="text" placeholder="password" name="pass"
+        required
+        pattern="(?=.*[A-Z])(?=.*[a-z])(?=.*[0-9])(?=.*[!@#$%^&*?]).{4,8}"
+        > 
+        <br><br>
+         <input type="tel" placeholder="phone number" name="tel"
+        required
+        maxlength="10"
+        pattern="[6-9]{1}[0-9]{9}"
+        > 
+        <br><br>
+        <input type="submit" value="Validate">
+    </form>
+</body>
+</html>

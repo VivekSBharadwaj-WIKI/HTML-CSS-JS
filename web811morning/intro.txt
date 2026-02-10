@@ -1,0 +1,487 @@
+6 months 
+90 days - theory (frontend , backend , database , git , GitHub , postman , ide , crt , programs)
+    assignments
+
+- 5 hrs / day
+- 3 hrs - subject(8:00 - 11:30) - 9:30 - 10:00
+- 1 hr  - assignment 
+- 1 hr  - crt / aptitude class
+
+placement pool -> mock interviews(1-10 => 7) -> eligible for interviews -  resume building sessions
+
+project session - group 
+
+JAVA FULL STACK DEVELOPMENT
+---------------------------
+what is application?
+- an application is a set of instructions used to perform specific task to satisfy the customer needs.
+
+
+ FULL STACK DEVELOPMENT
+-----------------------
+
+- end to end development.
+
+
+Java FSD
+python FSD
+dot net FSD
+
+MERN stack 
+M - mongoDB(database)
+E - ExpressJS(serverside)
+R - ReactJS (frontend)
+N - NodeJs(server side)
+
+
+MEAN stack 
+M - mongoDB(database)
+E - ExpressJS(serverside)
+A - Angular (frontend)
+N - NodeJs(server side)
+
+MEVN stack
+M - mongoDB(database)
+E - ExpressJS(serverside)
+V - VueJS (frontend)
+N - NodeJs(server side)
+
+
+frontend :- used to build user interface
+         - html , css , js , react , angular , bootstrap etc....
+
+backend(server/api layer / middleware) :- used to build a business logics.
+	- java , python , js , dot net , etc....
+
+database :- used to store the data permanently.
+	- MySQL , oracle DB , mongoDB , CouchDB etc... 
+
+
+- difference between web developer and web designer.
+
+web developer(UI developer) :- UI - user interface :- they will create an fully functionalized application by using  technologies such as html, css , javascript, java etc...
+
+web designer(UX developer) :- UX - user experience  - adobe , figma :- they will create a template/image of how an application should look like by using technologies such as figma adobe etc...
+
+
+major concerns 
+--------------
+-security
+- rich user interface
+- speed and performance
+- responsivness
+
+
+programming language ?
+----------------------
+- set of instructions used to interact with machines.
+
+1.low level language/machine level language :-  binary language (0's & 1's)
+				100111001010
+			
+2.mid level language / assembly level language :-  predefined words , ADD , MUL , SUB .
+				COMPILERS/TRANSPILERS 
+
+3.high level language :- It is human understandable code as well as it will converted to machine understandable code by compilers/interpreters.
+		- java , javascript , html , css , etc...
+
+
+
+applications are divided into 3 types . They are ,
+--------------------------------------------------
+1.desktop application :- 
+                  - no need of internet
+		  - data will store in the local storage
+		  - no need of updation
+
+2.web application 
+		- needs internet
+ 		- data will store in the offsite storage(database)
+		-  no need of updation
+
+
+3.mobile application
+		- needs internet
+		- data will store in the offsite storage(database)
+		- needs an updation
+
+Frontend - HTML , CSS , JS , REACTJS ,Bootstrap
+
+java -> core java (oops , multi , exceptional , collections , java8 features)
+
+MySQL  -> commands , joins , constraints , stored procedures , functional etc..
+
+advance java - jdbc , servlets , jsp ,spring , spring boot , spring web mvc , spring data jpa , spring security. CRUD
+
+
+
+
+HTML
+----
+- HTML stands for Hyper text markup language.
+- purpose of html is to create a basic structure of a web page.
+
+web page :- document / collection of information
+
+web site :- collection of web pages
+
+- Hyper  - linking
+- text   - information(text , audio , video , image , table , forms etc..)
+- markup - tags in html
+
+- html is a tag based language.
+- html consist of series of tags to display the data on the browser.
+- HTML is a case insensitive
+
+*** HTML is  -------------
+1.programming language
+2.scripting language
+3.markup language
+4.none of the above
+
+
+
+- Tim berners lee intoduced html in 1991
+1991 - html1 (18tags)
+1993 - html2
+1995 - html3
+1997 - html4
+1999- 2014 - XHTML
+2014 - html5 (stable) (apr. 140 tags)
+
+
+html5 features
+--------------
+- semantic tags
+- drag & drop
+- geolocation
+- canvas & svg
+- media tags
+- storages(local ,session)
+
+- Tags
+------
+- tags is to display the data on the browser
+- tags will suggest the browser to print the data.
+- tags are building blocks of html.
+
+- tags are predefine keyword enclosed within angular brackets/diamond brackets.
+syntax:-   <></> , <>/</>
+
+<> -> opening tag
+</>-> closing tag
+
+- tags are divided into 2 types
+1.paired tag / container tag
+2.unpaired tag / self-closing tag / empty tag / singleton tag / void elements
+
+
+1.paired tag 
+------------
+- if a tag having both opening tag and closing tag together then it is called as paired tag.
+ex:-  <></>
+      <div></div>, <h1></h1> , <p></p> , <table></table> , <html></html> etc...
+
+2.unpaired tag:-
+-----------------
+- if a tag is having only opening tag / self closing tag then it is unpaired tag.
+ex:- <> , </>
+
+    <img> or <img/> , <br> , <hr> , <link/> , <input/> etc...
+
+
+what is html elements ?
+- A tag which consist of opening tag , content and closing tag then it is called as html element.
+ex:-  <div>Content</div> , <a href=""> google </a>
+
+ide - vs code 
+
+basic structure of html
+-----------------------
+- html file must be created with .html or .htm extention
+
+<!DOCTYPE html > :- Document declaration type
+
+<html></html> :- root element of html document
+
+head 
+
+utf-8 :- Unicode transformation format 8 bit
+
+
+
+attributes
+-----------
+- attributes is used to add additional information to the tags.
+- 
+
+<!-- comments to be done -->
+
+
+Basic tags 
+----------
+heading tags 
+------------
+
+<h1></h1>  - highest priority - by default font size is 32px
+<h2></h2>  - 24px
+<h3></h3>  - 18.72px
+<h4></h4>  - 16px
+<h5></h5>  - 13.28px
+<h6></h6>  - least priority - by default font size of 10.72px
+
+<p></p> :- it is used to print a normal text as a paragraph in the document. its default font size is 16px
+
+<div></div> :- division tag  :- it is used as a container to store the children elements / tags.
+
+<span></span> :- container tag only but it is inline element.
+
+<br> :- break tag is used to add single line break in the content.
+
+<hr> :- horizontal line is used to add horizontal line in the web page.
+
+formatting tags 
+---------------
+
+1.bold tag <b></b>
+2.strong tag <strong></strong>
+3.italic tag <i></i>
+4.emphasize tag <em></em>
+5.mark tag <mark></mark>
+6.delete tag <del></del>
+7.underline tag <u></u>
+8.insert tag <ins></ins>
+9.strike tag <strike></strike>
+10.Big tag <big></big>
+11.small tag <small></small>
+12.superscript tag <sup></sup>
+13.subscript tag <sub></sub>
+
+image tag :-
+------------
+- to display the image on the web page we need image tag .
+
+syntax:-  <img src="image path/url" alt="" width="" height="" >
+
+src - it is source to provide image path / url .
+alt - it is a alternative attribute to display the name when the image is not working.
+width - it is used to set the width of the image 
+height - it is used to set the height of the image.
+
+ways of adding the path for the source attribute
+------------------------------------------------
+1.absolute path :- if the image path / url is copied from outside the working directory the it is called as absolute path.
+
+2.relative path :-  if the image path / url is copied within the working directory then it is called as relative path.
+
+anchor tag 
+----------
+- anchor tag is used to link from one page to another page / one website to another website.
+
+syntax :-  <a >Link</a>
+
+
+#based navigation:-
+---------------------
+- this # based navigation can be achived by using id attribute.
+
+quatation tags
+-----------------
+<q></q>
+<blockquote></blockquote>
+<abbr title=""></abbr>
+<address></address>
+
+<bdo dir=""></bdo> :- bi-directional override
+
+
+semantic tags 
+-------------
+- semantic tags are introduced in html5 feature.
+- semantic tags which gives the meaning for the content which is written inside them.
+- semantic tags can be easily understandable by browser as well as developer too.
+
+
+<section></section>
+<article></article>
+<header ></header>
+<nav></nav>
+<main></main>
+<footer></footer>
+<aside></aside>
+<details></details> ;- one detail tag can contain only one summary tag.
+<summary></summary>
+<figure ></figure> :- it is just a container to store image and fig caption.
+<figcaption></figcaption>
+<time></time>
+
+grouping of elements
+----------------------
+- based on behavior and characteristics tags are divided into 2 types. They are , 
+	1.block level elements 
+	2.inline level elements
+
+block level element                     inline level elements
+------------------------------      ---------------------------------
+1.block elements occupies full      1.inline elements occupies only content width
+width of the screen/viewport
+
+2.block level elements always       2.inline level elements always starts in a same line
+starts in a new line.					/ next to each other.
+
+3.height and width can be modified  3.height and width cannot be modified.
+for block elements.
+
+4.block elements width is not       4.inline elements width is depend on content.
+depend on content
+
+5.margin can be given for all the   5.margin can give only left and right not for top 
+sides of a elements									and bottom.
+
+
+media tags 
+----------
+- to display any music/audio and video we have media tags 
+
+<audio src="" controls loop autoplay></audio>
+<video src="" controls loop autoplay></video>
+
+marquee tag:-
+-------------
+- marquee tag is used to print scrollable text on the web page.
+
+ <marquee direction="" behavior="" scrollamount="">content to be scrolled</marquee>
+
+direction :- it is used provide direction of scroll.
+			values - left(default) , right , up , down 
+
+behavior :- it will define how the scroll should happen.
+		values - scroll(default) , alternate , slide
+
+scrollamount :- it is used to increase / decrease the speed of scroll movement.
+
+
+iframe tag :-
+-------------
+- iframe is an inline frame used to create nested webpages / one web page 
+inside the anbother web page.
+- we can embedd youtube videos into the document.
+- we can embedd google maps into the document.
+- normal video also can be displayed with iframe tag.
+
+syntax :-  <iframe src="" frameborder="0/1" width="" height=""></iframe>
+
+
+list :-
+-------
+- collection of elements / items.
+
+types of list
+-------------
+1.order list 
+2.unorder list 
+3.definition list 
+
+nested list 
+
+1.ordered list  :-
+------------------
+- ordered list will list the items in a proper sequence / numbering types.
+syntax :-   <ol></ol>
+
+- ordered list always written with <li></li> tag to print the data in the sequence.
+
+<ol>
+ <li></li>
+</ol>
+
+- ol will have mainly 3 attributes .
+
+type  - it is used to give numbering type.
+	- number , capital alphabet , small alpabets , capital roman , small roman.
+start - it says where numbering type should start from. it will take only numbers as a value.
+reversed - to reverse the numbering type.
+
+nested list :-
+writing one list inside another list .
+
+<ol>
+   <li>list1</li>
+</ol>
+
+1.list1 
+	1.list2
+
+
+2.unordered list :-
+---------------------
+- unordered list list the data in  unsequential  order.
+- unordered list defined with <ul></ul> tag which is associated with <li></li> tag.
+<ul>
+  <li></li>
+</ul>
+
+- unordered list is having only one attribiute. ie.,
+	type - disc(default) , circle , sqaure 
+
+- definition list
+-definition list is defined by a tag called  <dl></dl>
+- <dl></dl> tag associated with 2 children tags called as ,
+		1.<dt></dt>  - definition term 
+		2.<dd></dd>  - definition description
+
+HTML 
+    explanation 
+CSS 
+    explanantion
+
+tables  :-
+------------
+- table is a combination of rows and columns.
+- to store the data in organized way.
+
+table , tr , th , td 
+- <thead></thead>
+- <tbody></tbody>
+- <tfoot></tfoot>
+
+<colgroup></colgroup>
+<col span="">
+
+forms 
+-----
+- to collect the users data.
+-  the common element in form is "input tag".
+
+
+
+
+
+
+
+
+
+
+
+
+Git and GitHub
+--------------
+version controls 
+
+
+Git -   Git is a tool used for pull and pushing the codes with commands.
+
+Github - Github is a cloud storage where it provides repositories to store the codes.
+
+
+the 5 main git commands to push the code from local repository to github repo.
+
+1. git init -> to initialize the git repository in local machine.
+
+2.git add filenames - to convert untracked files into tracked files .
+
+3.git commit -m "write any message" 
+
+4. git remote add origin https://github.com/harish595/web811febbatch1.git
+
+5. git push -u origin master

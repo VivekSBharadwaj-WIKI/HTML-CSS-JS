@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        button{
+            padding: 9px 45px;
+            background-color: orange;
+            color: #000;
+            border: none;
+            border-radius: 25px;
+        }
+    </style>
+</head>
+<body>
+    <button>Buy now</button>
+
+    <script>
+        let btn = document.querySelector("button");
+        btn.addEventListener("click" , ()=>{
+            console.log("button is clicked");
+            document.body.style.backgroundColor="teal";
+        })
+    </script>
+</body>
+</html>

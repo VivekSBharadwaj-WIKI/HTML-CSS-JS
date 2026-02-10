@@ -1,0 +1,394 @@
+what is fullstack?
+ - end to end development
+ - fullstack development is nothing but involving frontend , backend and databases.
+
+full stack is divided into majorly 3 types
+******************************************
+1.front end
+2.backend
+3.database
+
+1. frontEnd:- front end is nothing but building user interface(text , images, intercations ,animations.....).
+	technologies using in frontend are:-
+			1.HTML
+			2.CSS
+			3.JavaScript
+			4.Bootstrap
+			5.ReactJs
+			6.Angular
+			----
+2.Backend:- backend is used to write business logics.
+	technologies using in backend are:- 
+			1.Java
+			2.Python
+			3.PHP
+			4.NodeJs
+			5.Ruby
+			6.dot net , c , c# etc........
+
+3.Database:-database is used to store the data permanently.
+		technologies used in database:-
+				1.MySql
+				2.MongoDB
+				3.PostgressSql
+				4.SQLserver
+				5.cassandraDB
+				-----
+
+requirements to develop full stack application
+**********************************************
+
+
+what is the difference between web designer & web developer
+***********************************************************
+web designer(UX developer) :-  those will create the template(Image) of how an application should look.
+			    -  By using tools such as adobe photoshop , figma etc....
+			    - UX stands for "user experience"
+
+web developer (UI developer):-Those will develop the actual code for template and make that application as interactive.
+			     - by using technologies such as html , css  , js ,etc.....
+			     - UI stands for "User Interface"
+
+major concerns(challenges) in modern web development
+****************************************
+1.User interface:- rich UI.
+2.security
+3.speed & performance of an application.
+4.responsivness
+
+
+what is language?
+-language is a medium to communicate and to share information with others.
+
+what is programming language?
+- it is a set of instructions/ codes to communicate with machine.
+
+Programming languages divided into 3 types
+******************************************
+1.Low level language
+2.Mid level language
+3.High level language
+
+1. Low level language:- it is a language which cannot be understand by human being but can be easily understand by the machines.
+***********************
+		      - Binary language (0's & 1's)
+
+a = 10;
+b=20;
+a+b;     1010101101101000
+
+2.Mid level language:- it is also called assembly level language.
+		     - translators are used to convert assembly level language into machine language.
+		    - Mid level cannot used to develop applicatios such as flipkart, amazon....
+
+	a= 10;
+	b=20;
+	ADD a,b;   MUL , SUB , MOVE
+
+3.High Level language:- Codes will be written in human understandable  language and it will convert into machine understandable language by translator(compiler).
+	ex:- C , C# ,Java ,JavaScript, Html , CSS , Python ,etc.......
+
+
+high level language is classified into 3 types
+**********************************************
+1.desktop app
+2.web app
+3.mobile app
+
+desktop app:- an application which can be opened in desktop.
+	    - needs to be installed
+	    - doesn't need internet
+	    -they store the data locally
+	    - desktop applications are faster than web application & Mobile apps
+
+web applications:-Any app which opens inside a browser.
+		 -need not to be installed
+		 - needs internet to connect
+		 - no need to be updated
+		 - web apps are slower than desktop and mobile
+		 - stores the data in the offsite storage
+
+Mobile application:-Any app opens in mobile.
+		   - needs to be installed.
+		   - needs internet .
+		   - needs to be updated
+		   -faster than web apps
+		   - stores the data in the offsite storage
+
+HTML
+*****************
+- HTML stands for "HYPER TEXT MARKUP LANGUAGE"
+- HTML is used to create basic structure of web pages.
+- HTML was introduced by "TIM BERNER'S LEE" in 1991.
+- HTML is a case  insensitive.
+- "www" is also introduced by TIM BERNERS LEE in 1989.
+   1991 - HTML1(18 tags)
+   1993 - HTML2
+   1995 - HTML3
+   1997 - HTML4
+   1999 - 2014 XHTML(sustained in the market)
+   2014 - HTML5 (current version of html);
+
+
+
+Is HTML is programming language?
+-NO , HTML is a just "MARKUP LANGUAGE"
+
+MARKUP :- how the content will be displayed on the browser .
+
+Tags:- these tags will tell the browser how to display the data 
+     - HTML is having series of tags
+     -"TAGS" are the building blocks of HTML.
+
+what is tags?
+- tags are predefined keywords(reserved) enclosed within angular (<>) braces.
+	ex:- <></>
+- tags are used to create the actual content.
+- tags are divided into 2 types
+	1.Paired tag / container tag
+	2.unpaired tag / self-closing tag / empty tags / void elements / singleton tag
+
+Paired tags:- Any tags which is having opening tag and closing tag is called as paired tag.
+*************
+	     - closing tag is started with forward slash(/)
+		ex:- <p></p> , <div></div> , <body></body> , <head></head> , <html></html>
+
+unpaired tag:- these tags having only opening tags.
+		ex:- <img/> , <input/> , <br/> , <hr/> , <link/>
+
+installations of ide 
+*********************
+VS Code - it is a tool to create your html file.
+
+  - to install vs code use this link  - https://code.visualstudio.com/download
+
+- to create HTML File we should use file extension called .htm/.html
+   index.htm / index.html
+
+Basic structure of HTML
+***********************
+<!DOCTYPE html> :-It is a document type declaration statement , which gives instructions to the browser about current version of  html file(html5).
+
+<html></html> :- this tag is called as root element . which act as a parent element for head & body.
+
+<head></head>:- header part is also called as "invisible part". all the meta data / information will be written inside head tag.
+
+<meta> :- meta tag is used to hold meta informations like charset , keywords, width , autor etc......
+utf- 8 :- unicode transformation format 8-bit
+meta tag is also called as SEO(search engine optimi)
+
+body:- body part is the visible part of the document. all the content which should be show to the end user will be written inside body tag.
+
+
+
+
+
+
+
+what is html element?
+- the html element is a combination of opening tag , content & closing tag called as element.
+	syntax:- <h1>welcome to ExcelR </h1>
+
+
+Attributes
+**********
+- attributes are nothing but additional information about the tag.
+- attributes should be written in opening tag.
+- attributes should be in the form of key="value".
+
+attributes are classified into 3 types
+***************************************
+1.global attributes(basic attributes)
+2.predefined attributes(local attributes)
+3.boolean attributes
+
+1.global attributes:- these attributes can be used for all the html tags.
+********************
+	1.ID attribute(#) :- it is used to target unique / single element in html.
+	2.class attribute(.) : - it is used to target multiple elements.
+	3.title attribute :-it is used to define extra information when the user hover the cursor on the content
+	4.style attribute :- it is used to add styling/coloring to element
+
+2.Predefined / local attributes:- these attributes ca be used only to specific html elements.
+*********************************
+    ex: - src , href , alt , action , target,etc.........
+
+3.Boolean attributes:- these attributes doesnt have a value it will take a value based on true/false.
+**********************
+    ex:- reversed , controls , multiple.....
+
+4.custom attributes / user defined attributes:- 
+- these attributes are not a part of html5, but we are using explicitly.
+- custom attributes should be begin with "data-*".
+
+ <a data-link href="">Google</a>
+ <p data-para>Paragraph</p>
+
+
+ what is comment in html?
+ - comments are ignored values by the browser.
+ - comments will not be executed by the browser.
+
+ - <!-- comments to be done  -->
+
+
+Basics tags in html
+********************
+formatting tags
+header tags
+paragraph
+division
+image 
+anchor tag
+audio 
+video
+iframe
+marquee tag
+list tags
+
+formatting tags:- these tags are used to format the text content in the document.
+formatting tags are:-
+1.bold(<b></b>) : - this tag is used to add boldness to content
+2.strong(<strong></strong>):-
+3.italic(<i></i>)
+4.emphasis(<em></em>)
+5.underline(<u></u>)
+6.insert(<ins></ins>)
+7.super(<sup></sup>)
+8.sub(<sub></sub>)
+9.delete(<del></del>)
+10.strike(<strike></strike>)
+11.big(<big></big>)
+12.small(<small></small>)
+
+note:-all the formatting tags are inline level elements
+
+shortcut to create html basic structure  :- html:5 / shift + !
+***************************************
+
+header tags:- to define heading in the document we use header tags
+- by default header tags are bold in nature.
+totally 6 header tags are there
+h1 , h2, h3, h4 , h5 , h6  -> all header tags are block level elements
+h1 - is having most preference (32px)
+h2 - 24px
+h3 - 18.72px
+h4 - 16px
+h5 - 13.28px
+h6 - is having least preference(10.72px)
+
+<p></p>:- it is used to add paragraph content in the document.
+<div></div>:- div tag is used as a container in html.
+<img>:-img tag is used to add images in the document.
+image tag is having attributes like - src , alt , width , height
+src :- it is used to add path/source of the image
+	 - if source copied from outside the folder then that path will be called as absolute path
+	 - if source copied within the folder then that path will be called relatve path.
+alt :- whenever image is not displaying then alternative name will work.
+
+anchor tag:-anchor tag is also called as hyper linked tag.
+		   -hyper linking means linkin between one webpage to another web pages
+		<a href="">Link</a>
+
+hash based navigation:- this will done with id attribute 
+					  - id is indication with #
+					  - with the help of id attribiute we can navigate from one section to another section
+
+
+
+ Semantic elements & Non-semantic elements
+ ******************************************
+semantic tags:- these tags convey the meaning of the content which is written inside it.
+    - semantic tags clearly describes the meaning of the content to both developers and browser.
+semantic elements are:-
+                    header , aside , main , nav , footer  , article ,section
+                    details , summary , figure , figcaption , time
+
+non-semantic tags:-these tags doesnt convey any meaning of the content written inside it.
+ex:- <div></div> , span , etc..
+
+lorem :- to create dummy paragraph
+
+grouping of elements
+--------------------
+- based on behavior and characteristics tags are divided into 2 types. They are , 
+	1.block level elements 
+	2.inline level elements
+
+block level element                     inline level elements
+------------------------------      ---------------------------------
+1.block elements occupies full      1.inline elements occupies only content width
+width of the screen/viewport
+
+2.block level elements always       2.inline level elements always starts in a same line
+starts in a new line.					/ next to each other.
+
+3.height and width can be modified  3.height and width cannot be modified.
+for block elements.
+
+4.block elements width is not       4.inline elements width is depend on content.
+depend on content
+
+5.margin can be given for all the   5.margin can give only left and right not for top 
+sides of a elements									and bottom.
+
+
+
+
+
+
+media tags: - audio & video are the media tags
+audio & video must have an attributes  - src , controls
+src- src is used to add audio/video path source.
+controls :- it is used to add controls like play ,pause , volume,etc...
+
+
+marquee tag:-marquee tag is used to display the content which is moving from either top , left , bottom , right.
+			-Marquee is used to provide scrollable text on the browser.
+syntax : - <marquee direction="" behavior="">text to move</marquee>
+
+		direction - defines direction of content flow
+			-> left(default) , right , up , download
+		behavior:- it defines how the content should scroll
+
+		scroll(default): infinite number of times it will scroll from one end to another end
+		slide: is happens only once
+		alternate: it bounces the content
+
+		scrollamount :- it is used to specify the speed of scroll .
+
+Iframe tag :- this is also called as inline frame tag which is used to embed(to add) another html document(web page)
+				inside current html document(web page).
+			- iframe tag is used to create nested web pages(one page inside another one).
+			- attributes are :- src , frameborder , width , height
+			- src :- it is used to add source of web page , videos , maps , pdf etc..
+
+		- iframe tag is also used to embed youtube videos into html document.
+syntax :-  <iframe src="" frameborder=""></iframe>
+
+List:-
+******
+collection of items / list of items
+
+list are of types: - 1.ordered list
+					 2.unordered list
+					 3.definition list
+
+1.ordered list :- ordered list written with a tag called <ol></ol>
+				- <ol></ol> tag should be associated with <li></li> tag.
+				- ol is having mainly 3 attributes
+					-type :- to specify the numbering type
+					-start:- to specify the start from inbetween
+					-reversed:- to reverse the numbering type
+2.unordered list:-unordered list is written with <ul></ul>
+				 -unordered list is also associated with tag called <li></li>
+
+					
+
+3.Definition list:- A list of terms with its description.
+ - it is like a dictionary where terms is having a corresponding description.
+
+ - <dl></dl> - defintion list (parent tag)
+ - <dt></dt> - defintion terms (used to define terms)
+ - <dd></dd> - defintion description (corresponding explanation)
+
